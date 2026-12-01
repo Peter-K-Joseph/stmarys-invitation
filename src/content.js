@@ -205,8 +205,8 @@ export const PROGRAMME = [
     en: ['Prize Distribution', 'Best Student, Moral Science', ''],
   },
   {
-    ml: ['ആശംസ', 'ശ്രീ സ്റ്റാൻലി തോമസ്', 'സ്റ്റാഫ് സെക്രട്ടറി'],
-    en: ['Felicitation', 'Sri Stanly Thomas', 'Staff Secretary'],
+    ml: ['ആശംസ', 'ശ്രീമതി വാണി വർഗീസ്', 'സീനിയർ അസിസ്റ്റന്റ്'],
+    en: ['Felicitation', 'Smt. Vani Varghese', 'Senior Assistant'],
   },
   {
     ml: ['പ്രതിസ്പന്ദം', 'ശ്രീമതി ഷാന്റിമോൾ കെ.എ.\nശ്രീമതി ജിൻസി ആന്റണി', ''],
