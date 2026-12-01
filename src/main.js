@@ -63,7 +63,7 @@ async function boot() {
     loadImage('./assets/logo.png'),
     loadImage('./assets/school-900.webp'),
     loadImage('./assets/teacher-1.webp'),
-    loadImage('./assets/teacher-2.webp'),
+    loadImage('./assets/teacher-2-v2.webp'),
     document.fonts
       ? Promise.all([
           document.fonts.load('800 40px "Plus Jakarta Sans"'),

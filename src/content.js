@@ -167,8 +167,8 @@ export const TEXT = {
 // Programme (കാര്യപരിപാടി): [item, person, role]
 export const PROGRAMME = [
   { ml: ['ഈശ്വരപ്രാർത്ഥന', 'സ്കൂൾ ക്വയർ', ''], en: ['Prayer', 'School Choir', ''] },
-  { ml: ['റിപ്പോർട്ട്', 'സീനിയർ അസിസ്റ്റന്റ്', ''], en: ['Report', 'Senior Assistant', ''] },
   { ml: ['പ്രൊഫൈൽ വീഡിയോ', '', ''], en: ['Profile Video', '', ''] },
+  { ml: ['റിപ്പോർട്ട്', 'സീനിയർ അസിസ്റ്റന്റ്', ''], en: ['Report', 'Senior Assistant', ''] },
   {
     ml: ['സ്വാഗതം', 'റവ. ഫാ. പ്രവീൺ ഓടനാട്ട് CMI', 'മാനേജർ ഇൻ-ചാർജ്'],
     en: ['Welcome Address', 'Rev. Fr. Praveen Odanattu CMI', 'Manager in-Charge'],
